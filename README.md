@@ -10,7 +10,7 @@ The application models an order checkout flow supporting multiple payment implem
 - **Java:** 17
 - **Spring Boot:** 3.3.5
 - **Build Tool:** Maven
-- **Dependencies:** `spring-boot-starter`, `spring-boot-starter-test`
+- **Dependencies:** `spring-boot-starter`, `spring-boot-starter-test` 
 
 ## How to Run
 1. **Clone the repository:**

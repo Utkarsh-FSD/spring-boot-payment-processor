@@ -12,6 +12,11 @@ The application models an order checkout flow supporting multiple payment implem
 - **Build Tool:** Maven
 - **Dependencies:** `spring-boot-starter`, `spring-boot-starter-test`
 
+## How to Run
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Utkarsh-FSD/spring-boot-payment-processor.git](https://github.com/Utkarsh-FSD/spring-boot-payment-processor.git)
+
 ## 📂 Project Structure
 ```text
 springboot03/
